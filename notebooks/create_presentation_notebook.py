@@ -9,7 +9,7 @@ NOTEBOOK_PATH = os.path.join(PROJECT_ROOT, "notebooks", "02_presentation.ipynb")
 nb = nbf.v4.new_notebook()
 nb['cells'] = []
 
-# 0️⃣ Title Markdown Cell (Cover Slide)
+# Title Markdown Cell (Cover Slide)
 nb['cells'].append(nbf.v4.new_markdown_cell(
 """# **Top 10 Performing NASDAQ Stocks**  
 ### *1-Year Monthly Analysis & Insights*
